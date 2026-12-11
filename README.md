@@ -19,8 +19,8 @@
 | | Project | What it is | Platforms |
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/LinzN/MirraNET-Website/main/src/static/assets/brand/stem.svg" width="28"> | [**STEM**](https://github.com/LinzN/Stem) & [**Mirra**](https://github.com/LinzN/mirra) | Smart home framework with plugins, and an AI assistant that operates it from Discord and WhatsApp | Java |
-| <img src="https://raw.githubusercontent.com/FreeX-Studio/Freex-Media-Server/main/docs/brand/freex-app-icon.svg" width="28"> | [**FreeX**](https://github.com/FreeX-Studio) | Media server for movies and TV shows, with apps for the browser, TV, phone, desktop and Kodi | Linux, Windows, TV, Android, iOS · [freex.mirranet.de](https://freex.mirranet.de) |
-| <img src="https://raw.githubusercontent.com/Ondura-Suite/Ondura-Core/main/apps/ondura/public/ondura.svg" width="28"> | [**Ondura**](https://github.com/Ondura-Suite) | Office suite: mail, documents, spreadsheets, presentations, PDFs, notes and more | Windows, macOS, Linux, Android · [ondura.mirranet.de](https://ondura.mirranet.de) |
+| <img src="https://raw.githubusercontent.com/FreeX-Studio/Freex-Media-Server/main/docs/brand/freex-app-icon.svg" width="28"> | [**FreeX**](https://github.com/FreeX-Studio) | Media server for movies and TV shows, with apps for the browser, TV, phone, desktop and Kodi, and FreeXHT for a Raspberry Pi box | Linux, Windows, TV, Android, iOS, Raspberry Pi · [freex.mirranet.de](https://freex.mirranet.de) |
+| <img src="https://raw.githubusercontent.com/Ondura-Suite/Ondura-Core/main/apps/ondura/public/ondura.svg" width="28"> | [**Ondura**](https://github.com/Ondura-Suite) | Office suite: mail, documents, spreadsheets, presentations, PDFs, notes and more, plus Ondura Server for mail, files, chat and meetings on your own domain | Windows, macOS, Linux, Android · [ondura.mirranet.de](https://ondura.mirranet.de) · [Microsoft Store](https://apps.microsoft.com/detail/9nzhmbcz0v85) |
 | <img src="https://raw.githubusercontent.com/Parla-Studio/parla/main/docs/logo.svg" width="28"> | [**Parla**](https://github.com/Parla-Studio) | Language learning in short lessons, without ads or gamification | Android, iOS, Windows, Linux |
 | <img src="https://raw.githubusercontent.com/LinzN/Obsidia/main/assets/logo.svg" width="28"> | [**Obsidia**](https://github.com/LinzN/Obsidia) | Firmware tool for iPhone and iPad: shows signed versions, downloads and flashes them | Windows, macOS, Linux · [Microsoft Store](https://apps.microsoft.com/detail/9nsg9p945vbz) |
 
@@ -31,4 +31,4 @@
 - [**snapmaker2mqtt**](https://github.com/LinzN/snapmaker2mqtt) – status and events of the Snapmaker U1 over MQTT
 - [**wiim-java-api**](https://github.com/LinzN/wiim-java-api) – Java client for the WiiM HTTP API
 
-Java artifacts are published to the [MirraNET Maven repository](https://builds.mirranet.de/plugin/repository/everything/), Linux packages to `apt.mirranet.de` – see [www.mirranet.de](https://www.mirranet.de/#infrastructure) for how to add them.
+Java artifacts are published to the [MirraNET Maven repository](https://builds.mirranet.de/plugin/repository/everything/), Linux packages to `apt.mirranet.de` (channels `stable` and `dev`) – see [www.mirranet.de](https://www.mirranet.de/#infrastructure) for how to add them.
