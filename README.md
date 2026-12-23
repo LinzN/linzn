@@ -32,3 +32,7 @@
 - [**wiim-java-api**](https://github.com/LinzN/wiim-java-api) – Java client for the WiiM HTTP API
 
 Java artifacts are published to the [MirraNET Maven repository](https://builds.mirranet.de/plugin/repository/everything/), Linux packages to `apt.mirranet.de` (channels `stable` and `dev`) – see [www.mirranet.de](https://www.mirranet.de/#infrastructure) for how to add them.
+
+## 3D printing
+
+<img src="https://raw.githubusercontent.com/LinzN/MirraNET-Website/main/src/static/assets/brand/printlab.svg" width="28" align="left" alt=""> [**Mirra's PrintLab**](https://www.mirras-printlab.de) – shop for 3D-printed holders, organisers, spare parts and decoration, and printing of your own models
